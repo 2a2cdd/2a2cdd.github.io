@@ -1,7 +1,7 @@
-site_name: YG的个人网站
-site_url: https://YG.github.io
-site_author: YG
-site_description: YG的个人网站
+site_name: Yang的个人网站
+site_url: https://2a2cdd.github.io
+site_author: Yang
+site_description: Yang的个人网站
 
 nav:
   - 首页: index.md
@@ -33,9 +33,9 @@ theme:
     - search.highlight
     - content.code.copy
 
-repo_url: https://github.com/YG/YG.github.io
-repo_name: YG.github.io
-copyright: YG CC-BY-4.0
+repo_url: https://github.com/2a2cdd/2a2cdd.github.io
+repo_name: 2a2cdd.github.io
+copyright: Yang CC-BY-4.0
 
 plugins:
   - search:
