@@ -1,0 +1,56 @@
+site_name: YG的个人网站
+site_url: https://YG.github.io
+site_author: YG
+site_description: YG的个人网站
+
+nav:
+  - 首页: index.md
+  - 博客:
+    - blog/index.md
+
+theme:
+  name: material
+  language: zh
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: orange
+      toggle:
+        icon: material/weather-night
+        name: 切换至夜间模式
+    - scheme: slate
+      primary: indigo
+      accent: orange
+      toggle:
+        icon: material/weather-sunny
+        name: 切换至日间模式
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.indexes
+    - navigation.expand
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+repo_url: https://github.com/YG/YG.github.io
+repo_name: YG.github.io
+copyright: YG CC-BY-4.0
+
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
+  - tags
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - admonition
+  - pymdownx.details
+  - footnotes
